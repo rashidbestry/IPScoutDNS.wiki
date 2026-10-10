@@ -316,7 +316,8 @@ Failed selections show `TCP[] TLS[] HTTP[] ICMP[] NO WORKING IP`: `X` marks an
 attempted stage with no success; empty brackets mean success, disabled or not
 attempted. Cache hits log `CACHE HIT` with the cached IP and protocol, without
 a fresh-resolution summary. Domains with no IPv4 candidates have no result
-summary. Resolver, TLS, copy and file-write errors can still appear separately.
+summary. Compact resolution logging suppresses per-candidate DNS/TLS/HTTP/ICMP
+diagnostics; Active fallback, copy and file-write errors can still appear separately.
 
 A termination signal cancels pending work and schedule waits. Active shuts down
 both DNS listeners, waits for copy workers, and attempts a final saved-log copy
